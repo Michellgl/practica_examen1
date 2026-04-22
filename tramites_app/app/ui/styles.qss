@@ -1,0 +1,64 @@
+/* ===== GENERAL ===== */
+QWidget {
+    font-family: "Segoe UI", Arial;
+    font-size: 13px;
+    background-color: #F4F6F8;
+}
+
+/* ===== TABS ===== */
+QTabWidget::pane {
+    border: 1px solid #CCCCCC;
+    background: white;
+    border-radius: 6px;
+}
+
+QTabBar::tab {
+    background: #E0E0E0;
+    padding: 8px;
+    border-radius: 4px;
+    margin: 2px;
+}
+
+QTabBar::tab:selected {
+    background: #1976D2;
+    color: white;
+}
+
+/* ===== INPUTS ===== */
+QLineEdit, QComboBox, QDateEdit {
+    border: 1px solid #CCCCCC;
+    border-radius: 5px;
+    padding: 5px;
+    background: white;
+}
+
+QLineEdit:focus, QComboBox:focus {
+    border: 1px solid #1976D2;
+}
+
+/* ===== BOTONES ===== */
+QPushButton {
+    background-color: #1976D2;
+    color: white;
+    padding: 6px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #1565C0;
+}
+
+QPushButton:pressed {
+    background-color: #0D47A1;
+}
+
+/* ===== LABELS ===== */
+QLabel {
+    color: #333333;
+}
+
+/* ===== MENSAJES ===== */
+QMessageBox {
+    background-color: white;
+}
